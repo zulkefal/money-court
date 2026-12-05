@@ -1,5 +1,5 @@
-Stats snapshot for 2026-12-03
-Compared to: 2026-12-01
+Stats snapshot for 2026-12-05
+Compared to: 2026-12-03
 
 TITLE                                                              V   +24h    /day    L   C     STATUS
 ----------------------------------------------------------------------------------------------------
@@ -19,7 +19,6 @@ $310 Ozzie vs Delilah | Money Court #shorts                       55      —   
 $6,000 Horatio vs Serafina | Money Court #shorts                  53      —     0.6    0   0     public
 $6,000 Edwin vs Claudia | Money Court #shorts                     52      —     0.9    0   0     public
 Lionel vs Birdie | Money Court #shorts                            49      —     0.6    1   0     public
-Garrick vs Annika | Money Court #shorts                           47      —     0.5    0   0     public
 $2,900 Rafferty vs Imogen | Money Court #shorts                   45      —     0.6    0   0     public
 $4,000 Grant vs Wanda | Money Court #shorts                       45      —     0.4    0   0     public
 $1,100 Ambrose vs Aurelia | Money Court #shorts                   43      —     0.7    0   0     public
@@ -31,7 +30,7 @@ $210 Godfrey vs Ernestine | Money Court #shorts                   30      —   
 $3,200 Alaric vs Adelina | Money Court #shorts                    30      —     0.5    0   0     public
 Kendrick vs Hilda | Money Court #shorts                           27      —     0.5    0   0     public
 Harold vs Rosemary | Money Court #shorts                          27      —     0.3    1   0     public
-$3,000 Lyle vs Lucia | Money Court #shorts                        26      —     1.4    0   0     public
+$3,000 Lyle vs Lucia | Money Court #shorts                        26      —     1.3    0   0     public
 $1,400 Hamish vs Honora | Money Court #shorts                     25      —     0.7    0   0     public
 Leopold vs Annabelle | Money Court #shorts                        25      —     0.3    0   0     public
 Ellis vs Wilhelmina | Money Court #shorts                         25      —     0.3    0   0     public
@@ -40,7 +39,8 @@ Thaddeus vs Cordelia | Money Court #shorts                        22      —   
 $5,700 Duke vs Verity | Money Court #shorts                       22      —     0.2    0   0     public
 $200 Ronan vs Corinne | Money Court #shorts                       22      —     0.2    0   0     public
 $3,000 Callum vs Orla | Money Court #shorts                       22      —     0.2    0   0     public
-$1,000,000 Lawrence vs Ottoline | Money Court #shorts             21      —     0.3    0   0     public
+$1,000,000 Lawrence vs Ottoline | Money Court #shorts             21      —     0.2    0   0     public
+$900 Gus vs Winifred | Money Court #shorts                        20      —     0.2    0   0     public
 $900 Gus vs Winifred | Money Court #shorts                        20      —     0.2    0   0     public
 $40 Archibald vs Perpetua | Money Court #shorts                   20      —     0.2    0   0     public
 $50,000 Abner vs Rosalind | Money Court #shorts                   20      —     0.2    1   0     public
@@ -52,14 +52,14 @@ Zane vs Sabine | Money Court #shorts                              19      —   
 $11,000 Geoffrey vs Elvira | Money Court #shorts                  18      —     0.6    2   0     public
 $4,000 Simon vs Juniper | Money Court #shorts                     18      —     0.2    0   0     public
 August vs Clementine | Money Court #shorts                        18      —     0.2    1   0     public
-$1 Desmond vs Petra | Money Court #shorts                         18      —     0.2    0   0     public
+$1 Desmond vs Petra | Money Court #shorts                         18      —     0.1    0   0     public
 Quinton vs Marisol | Money Court #shorts                          18      —     0.1    0   0     public
 Reggie vs Thalia | Money Court #shorts                            18      —     0.1    2   0     public
 $1,800 Chet vs Lorelei | Money Court #shorts                      17      —     0.2    0   0     public
-Rex vs Nell | Money Court #shorts                                 17     +1     0.1    1   0     public
-$1,300 Lowell vs Jocelyn | Money Court #shorts                    16      —     0.8    0   0     public
+Rex vs Nell | Money Court #shorts                                 17      —     0.1    1   0     public
+$1,300 Lowell vs Jocelyn | Money Court #shorts                    16      —     0.7    0   0     public
 Montgomery vs Beatrix | Money Court #shorts                       15      —     0.2    1   0     public
-$90 Floyd vs Doreen | Money Court #shorts                         14      —     0.4    0   0     public
+$90 Floyd vs Doreen | Money Court #shorts                         14      —     0.3    0   0     public
 Fitzgerald vs Clarissa | Money Court #shorts                      14      —     0.2    0   0     public
 Wyatt vs Rhea | Money Court #shorts                               13      —     0.1    1   0     public
 Marcus vs Willa | Money Court #shorts                             13      —     0.1    0   0     public
@@ -70,7 +70,7 @@ $15 Sawyer vs Fenna | Money Court #shorts                         12      —   
 Otis vs Delphine | Money Court #shorts                            12      —     0.1    0   0     public
 Alvin vs Elsie | Money Court #shorts                              12      —     0.1    0   0     public
 $50 Miles vs Tessa | Money Court #shorts                          12      —     0.1    0   0     public
-$3,000 Baxter vs Arabella | Money Court #shorts                   11      —     0.8    0   0     public
+$3,000 Baxter vs Arabella | Money Court #shorts                   11      —     0.7    0   0     public
 $40,000 Wendell vs Constance | Money Court #shorts                11      —     0.1    0   0     public
 $216 Jarvis vs Solveig | Money Court #shorts                      11      —     0.1    0   0     public
 Chad vs Renee | Money Court #shorts                               11      —     0.1    0   0     public
@@ -95,20 +95,20 @@ $9,000 Bertram vs Astrid | Money Court #shorts                     7      —   
 $8,000 Leroy vs Jacqueline | Money Court #shorts                   7      —     0.3    0   0     public
 $1,900 Lennox vs Isolde | Money Court #shorts                      7      —     0.3    0   0     public
 $4,200 Harvey vs Eunice | Money Court #shorts                      7      —     0.2    0   0     public
-$7,000 Atticus vs Amara | Money Court #shorts                      6      —     0.2    0   0     public
+$7,000 Atticus vs Amara | Money Court #shorts                      6      —     0.1    0   0     public
 $40,000 Malcolm vs Junie | Money Court #shorts                     6      —     0.1    0   0     public
 $40 Dallas vs Peony | Money Court #shorts                          6      —     0.1    0   0     public
 $5,600 Bennett vs Priscilla | Money Court #shorts                  6      —     0.1    0   0     public
 Harlan vs Greer | Money Court #shorts                              6      —     0.1    0   0     public
 Devon vs Cleo | Money Court #shorts                                6      —     0.1    0   0     public
 Herbert vs Lorna | Money Court #shorts                             6      —     0.0    0   0     public
+$600 Crispin vs Carmen | Money Court #shorts                       5     +1     1.0    0   0     public
 $600 Marshall vs Kathleen | Money Court #shorts                    5      —     0.3    0   0     public
 $900 Graham vs Esme | Money Court #shorts                          5      —     0.1    0   0     public
 $5,000 Dudley vs Celeste | Money Court #shorts                     5      —     0.1    0   0     public
 $3,000 Ignatius vs Roberta | Money Court #shorts                   5      —     0.1    0   0     public
 Augustus vs Philippa | Money Court #shorts                         5      —     0.1    0   0     public
-$600 Crispin vs Carmen | Money Court #shorts                       4     +1     1.0    0   0     public
-$1,080 Calvin vs Augusta | Money Court #shorts                     4      —     0.4    0   0     public
+$1,080 Calvin vs Augusta | Money Court #shorts                     4      —     0.3    0   0     public
 $70,000 Maurice vs Kendra | Money Court #shorts                    4      —     0.2    0   0     public
 Emory vs Lucinda | Money Court #shorts                             4      —     0.0    0   0     public
 Abel vs Noor | Money Court #shorts                                 4      —     0.0    0   0     public
@@ -116,14 +116,15 @@ Troy vs Lena | Money Court #shorts                                 4      —   
 $3,000 Everett vs Romy | Money Court #shorts                       4      —     0.0    0   0     public
 $10,000 Dexter vs Pearl | Money Court #shorts                      4      —     0.0    0   0     public
 Casper vs Renata | Money Court #shorts                             4      —     0.0    0   0     public
+$13,000 Sterling vs Odile | Money Court #shorts                    3      —     2.5    1   0     public
 $90,000 Magnus vs Juliet | Money Court #shorts                     3      —     0.2    0   0     public
 $2,600 Edmund vs Charlotte | Money Court #shorts                   3      —     0.1    0   0     public
 $1,400 Warren vs Talia | Money Court #shorts                       3      —     0.0    0   0     public
 $80,100 Gideon vs Ingrid | Money Court #shorts                     3      —     0.0    0   0     public
-$400 Dexter vs Willa | Money Court #shorts                         3      —     0.0    0   0     public
-$6,000 Darius vs Cassandra | Money Court #shorts                   2     +1     0.7    0   0     public
+$6,000 Darius vs Cassandra | Money Court #shorts                   2      —     0.5    0   0     public
+$38,000 Conrad vs Calla | Money Court #shorts                      2     +1     0.3    0   0     public
 $8,000 Chester vs Bettina | Money Court #shorts                    2      —     0.2    0   0     public
-$2,250 Cedric vs Bernice | Money Court #shorts                     2     +1     0.2    0   0     public
+$2,250 Cedric vs Bernice | Money Court #shorts                     2      —     0.2    0   0     public
 $1,200 Lester vs Janice | Money Court #shorts                      2      —     0.1    0   0     public
 $3,200 Gregory vs Eugenia | Money Court #shorts                    2      —     0.1    0   0     public
 $200 Fabian vs Dominique | Money Court #shorts                     2      —     0.1    0   0     public
@@ -138,7 +139,6 @@ Boyd vs Marta | Money Court #shorts                                2      —   
 Vince vs Della | Money Court #shorts                               2      —     0.0    0   0     public
 Trent vs Bianca | Money Court #shorts                              2      —     0.0    0   0     public
 $200 Jonah vs Freya | Money Court #shorts                          2      —     0.0    0   0     public
-$38,000 Conrad vs Calla | Money Court #shorts                      1      —     0.2    0   0     public
 $40,000 Byron vs Audra | Money Court #shorts                       1      —     0.1    0   0     public
 $2,000 Leland vs Irene | Money Court #shorts                       1      —     0.0    0   0     public
 $2,000 Gavin vs Eleanor | Money Court #shorts                      1      —     0.0    0   0     public
